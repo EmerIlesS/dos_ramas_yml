@@ -1,0 +1,17 @@
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    border: 1px solid #dd3636;
+    padding: 8px;
+}
+
+.table th {
+    background-color: #11a883;
+    text-align: left;
+}
+.table tr:nth-child(even) {
+    background-color: #040244;
+}
